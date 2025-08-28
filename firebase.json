@@ -1,0 +1,22 @@
+{
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "sevaspends",
+                    "appId": "1:243217812008:android:c874f72340a1c3187e431d",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "sevaspends",
+                    "configurations": {
+                        "android": "1:243217812008:android:c874f72340a1c3187e431d",
+                        "web": "1:243217812008:web:0438bbe69d071faf7e431d"
+                    }
+                }
+            }
+        }
+    }
+}

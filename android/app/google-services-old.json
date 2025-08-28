@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "243217812008",
+    "project_id": "sevaspends",
+    "storage_bucket": "sevaspends.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243217812008:android:c874f72340a1c3187e431d",
+        "android_client_info": {
+          "package_name": "com.iyf.sevaspends"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAP4dHnPzBVGXt_SUvQjmCkRnVKENnrQq0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
